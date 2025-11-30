@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href=../VERIFICATION/CSS/style.css">
+</head>
+<body>
+<?php
+// Simuler la récupération des codect depuis la base de données
+$codects = ['1', '2', '3'];
+?>
+
+<fieldset>
+    <legend>Agent</legend>
+    <form >
+        <div class="loadContent">
+            <label for="id">ID:</label>
+            <input type="text" id="id" name="id">
+            <label for="nom">Nom:</label>
+            <input type="text" id="nom" name="nom">
+        </div>
+        <div>
+            <label for="prenom">Prénom:</label>
+            <input type="text" id="prenom" name="prenom">
+            <label for="naissance">Date de naissance:</label>
+            <input type="date" id="naissance" name="naissance">
+        </div>
+        <div>
+           
+            <label for="sexe">Sexe:</label>
+            <select name="sexe" id="sexe">
+                <option value="M">M</option>
+                <option value="F">F</option>
+
+
+            </select>
+
+           
+        </div>
+        <div>
+            <label for="salaire">Salaire:</label>
+            <input type="number" id="salaire" name="salaire">
+        </div>
+        <div>
+            <label for="codect">Code CT:</label>
+            <select id="codect" name="codect">
+                <?php foreach ($codects as $codect): ?>
+                    <option value="<?php echo $codect; ?>"><?php echo $codect; ?></option>
+                <?php endforeach; ?>
+            </select>
+        </div>
+        <div style="text-align: center; margin-top: 20px;">
+            <button type="submit">Valider</button>
+        </div>
+    </form>
+</fieldset>
+</body>
+</html>

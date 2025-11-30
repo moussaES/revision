@@ -1,0 +1,75 @@
+
+
+@import url()
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif ;
+}
+body{
+    background-color:rgb(189, 135, 222);
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    height: 100vh;
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif ;
+}
+form{
+    display:flex ;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.2);
+}
+h4{
+    text-align: center;
+    font-size: 20px;
+}
+hr{
+    margin: 10px 0;
+    background-color: antiquewhite;
+    border: 0;
+    height: 1px;
+    width: 100px;
+}
+name-field {
+
+    display: flex;
+    width: 100px;
+    justify-content: space-between;
+}
+.name-field div {
+    display: flex;
+    flex-direction: column;
+}
+.name-field {
+    width: 49%;
+}
+label{
+    margin-bottom: 6px;
+
+}
+input{
+    margin-bottom: 5px;
+    padding: 5px;
+    outline: o;
+    border: 1px solid #17a2b8;
+}
+P{
+    text-align: center;
+    margin: 5px 0;
+    font-size: 14px;
+}
+p a {
+    text-decoration: o;
+    color: #17a2b8;
+    
+}
+p a:hover{
+    text-decoration: underline;
+}
